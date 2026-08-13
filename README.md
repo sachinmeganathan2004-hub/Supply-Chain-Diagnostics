@@ -1,4 +1,4 @@
-# Supply Chain & Order Fulfillment Intelligence
+# Supply-Chain-Diagnostics
 
 ## Project Overview
 This project is an enterprise-grade analytics solution designed to identify multi-million-dollar systemic supply chain bottlenecks. Using a 180,000-row operational dataset, this project tracks deteriorating fulfillment, pinpoints severe late delivery rates, and exposes the negative financial impacts on high-margin product categories. 
